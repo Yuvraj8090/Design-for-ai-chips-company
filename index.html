@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>AI Silicon Leader</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui']
+      },
+      colors: {
+        void: '#05070D',
+        neon: {
+          cyan: '#4DE3FF',
+          violet: '#9B8CFF',
+          emerald: '#3CFFD0'
+        }
+      }
+    }
+  }
+}
+</script>
+
+<style>
+/* ================== ELITE EFFECTS ================== */
+
+.glass {
+  backdrop-filter: blur(30px);
+  background: rgba(255,255,255,0.04);
+}
+
+.glow {
+  box-shadow:
+    0 0 40px rgba(77,227,255,.12),
+    inset 0 0 1px rgba(255,255,255,.3);
+}
+
+.text-glow {
+  text-shadow: 0 0 25px rgba(155,140,255,.35);
+}
+
+/* Animated chip trace */
+@keyframes trace {
+  from { stroke-dashoffset: 400; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Slow scroll fade */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1.6s cubic-bezier(.16,1,.3,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+</style>
+</head>
+
+<body class="bg-void text-white font-sans overflow-x-hidden">
+
+<!-- ================= CINEMATIC BACKDROP ================= -->
+<div class="fixed inset-0 -z-10">
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(77,227,255,.12),transparent_40%)]"></div>
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(155,140,255,.12),transparent_45%)]"></div>
+</div>
+
+<!-- ================= FLOATING NAV ================= -->
+<nav class="fixed top-6 inset-x-0 z-50 px-6">
+  <div class="max-w-7xl mx-auto glass glow rounded-full px-8 py-4 flex justify-between items-center">
+    <div class="tracking-[0.3em] text-sm">A I X C O R E</div>
+    <div class="hidden md:flex gap-10 text-xs opacity-70">
+      <span>Architecture</span>
+      <span>Silicon</span>
+      <span>Research</span>
+      <span>Investors</span>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO (ASYMMETRIC) ================= -->
+<section class="min-h-screen flex items-center px-8 pt-40">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+
+    <!-- LEFT -->
+    <div class="lg:col-span-7 space-y-8 reveal">
+      <h1 class="text-[clamp(3rem,6vw,5.5rem)] leading-[0.95] font-semibold">
+        World’s most valuable<br/>
+        <span class="bg-gradient-to-r from-neon-cyan to-neon-violet bg-clip-text text-transparent text-glow">
+          AI chip company
+        </span>
+      </h1>
+
+      <p class="max-w-xl text-white/60 text-lg">
+        We design the silicon that defines intelligence —
+        from planetary-scale data centers to autonomous machines.
+      </p>
+
+      <div class="flex gap-6 pt-4">
+        <button class="px-8 py-4 rounded-full glass glow hover:scale-[1.03] transition">
+          Explore Architecture
+        </button>
+        <button class="px-8 py-4 rounded-full border border-white/20 hover:border-neon-violet transition">
+          View Silicon
+        </button>
+      </div>
+    </div>
+
+    <!-- RIGHT: ANIMATED CHIP -->
+    <div class="lg:col-span-5 reveal">
+      <svg viewBox="0 0 300 300" class="w-full max-w-md mx-auto">
+        <rect x="40" y="40" width="220" height="220" rx="28"
+          fill="none" stroke="url(#g1)" stroke-width="2"/>
+        <path d="M80 150h140M150 80v140"
+          stroke="#4DE3FF" stroke-width="1.5"
+          stroke-dasharray="400"
+          style="animation:trace 3s ease forwards"/>
+        <defs>
+          <linearGradient id="g1">
+            <stop offset="0%" stop-color="#4DE3FF"/>
+            <stop offset="100%" stop-color="#9B8CFF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ARCHITECTURE COMPARISON ================= -->
+<section class="px-8 py-32">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+
+    <div class="space-y-6 reveal">
+      <h2 class="text-4xl font-medium">
+        Architecture that outscales<br/>everything else
+      </h2>
+      <p class="text-white/55 max-w-md">
+        Designed for parallel intelligence, memory coherence,
+        and extreme energy efficiency.
+      </p>
+    </div>
+
+    <!-- Interactive comparison -->
+    <div class="space-y-6 reveal">
+      <div class="glass rounded-[2rem] p-8 glow hover:scale-[1.02] transition">
+        <p class="text-sm text-neon-cyan">AIX Neural Fabric</p>
+        <p class="text-white/60 mt-2">
+          Unified memory, trillion-node scaling, zero-copy inference
+        </p>
+      </div>
+
+      <div class="glass rounded-[2rem] p-8 opacity-40 hover:opacity-100 transition">
+        <p class="text-sm">Legacy GPU Architecture</p>
+        <p class="text-white/40 mt-2">
+          Fragmented memory, power bottlenecks
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PERFORMANCE STRIP ================= -->
+<section class="px-8 py-28">
+  <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center reveal">
+    <div>
+      <p class="text-5xl font-semibold text-neon-cyan">$3T+</p>
+      <p class="text-xs text-white/40 mt-2">Market Cap</p>
+    </div>
+    <div>
+      <p class="text-5xl font-semibold text-neon-emerald">1000×</p>
+      <p class="text-xs text-white/40 mt-2">Compute Density</p>
+    </div>
+    <div>
+      <p class="text-5xl font-semibold text-neon-violet">90%</p>
+      <p class="text-xs text-white/40 mt-2">Energy Efficiency</p>
+    </div>
+    <div>
+      <p class="text-5xl font-semibold">500+</p>
+      <p class="text-xs text-white/40 mt-2">Global Customers</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="px-8 py-24 text-white/40 text-sm">
+  <div class="max-w-7xl mx-auto flex justify-between flex-wrap gap-6">
+    <span>© 2026 AIXCORE Semiconductor</span>
+    <div class="flex gap-8">
+      <span>Technology</span>
+      <span>Products</span>
+      <span>Research</span>
+      <span>Careers</span>
+      <span>Investors</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Slow cinematic reveal */
+const reveals = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver(
+  entries => entries.forEach(e => e.isIntersecting && e.target.classList.add('visible')),
+  { threshold: 0.15 }
+);
+reveals.forEach(r => obs.observe(r));
+</script>
+
+</body>
+</html>
